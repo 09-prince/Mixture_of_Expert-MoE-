@@ -1,0 +1,17 @@
+{
+  "perplexity": 8.289706230163574,
+  "average_loss": 2.1150146661397335,
+  "expert_usage": {
+    "1": 4433,
+    "2": 3910,
+    "3": 5077,
+    "0": 3372
+  },
+  "total_parameters": 74288640,
+  "model_config": {
+    "dim": 512,
+    "n_layers": 6,
+    "n_heads": 8,
+    "num_experts": 4
+  }
+}
